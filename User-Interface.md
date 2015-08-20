@@ -6,8 +6,11 @@ Has 3 buttons for the user - to begin the game, to go to the options screen and 
 
 ## Options Screen  
   
-Gives the user the options to control the volume of both the music and the sound effects (as well as total mute). They also can change the visual quality of the game (low, medium, high) 
+Gives the user the options to control the volume of both the music and the sound effects (as well as total mute). They also can change the visual quality of the game (low, medium, high). Lastly the user has the option to pick what colour they would like to play as.  
+
 ## Game Screen  
+  
+
   
 ## Pause Screen  
   
