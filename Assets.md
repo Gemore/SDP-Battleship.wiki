@@ -10,11 +10,12 @@
 2. Background image (main screen)
 3. Ocean
 4. Ships
+5. Grid
 
 ## Sound Effects:-
 1. When game starts
 2. Miss Hit
 3. Single Hit
 4. When ship is destroyed
-5. Game Over 
+5. Game Over (Victory & Defeat)
 6. Background music
