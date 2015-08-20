@@ -1,0 +1,20 @@
+## Ships:-  
+1. Aircraft Carrier  (5)
+2. Battle Ship  (4)
+3. Submarine (3)
+4. Destroyer (2)
+5. Patrol Boat (2)
+
+## Images:- 
+1. Icons
+2. Background image (main screen)
+3. Ocean
+4. Ships
+
+## Sound Effects:-
+1. When game starts
+2. Miss Hit
+3. Single Hit
+4. When ship is destroyed
+5. Game Over 
+6. Background music
