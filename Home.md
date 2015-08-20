@@ -3,4 +3,4 @@
 Section 3: Game screens and flow  
 [Section 4: User Interface] (https://github.com/Gemore/SDP-Battleship/wiki/User-Interface)  
 Section 5: Gameplay  
-Section 6: Assets  
+[Section 6: Assets] https://github.com/Gemore/SDP-Battleship/wiki/Assets  
