@@ -9,11 +9,11 @@
 + (.)   
 
 ##sound:
- .game music
- .ship sink
- .explosion
- .victory
- .defeat
++ game music
++ ship sink
++ explosion
++ victory
++ defeat
          
 
       
