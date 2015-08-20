@@ -10,7 +10,7 @@ If all ships of a player are sunk then the other player will win the game.
 + Explosion(Hit) 
 + Miss   
 
-##sound:
+## Sounds:
 + Game music
 + Ship sink
 + Explosion
