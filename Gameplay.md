@@ -5,8 +5,8 @@
 
 ##Image:  
 + Ships  
-+. (X)  
-+. (.)   
++ (X)  
++ (.)   
 
 ##sound:
  .game music
