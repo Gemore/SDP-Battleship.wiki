@@ -1,3 +1,5 @@
+    List of the Ships, Images and Sound Effects that will be used in BattleShip game.
+
 ## Ships:-  
 1. Aircraft Carrier  (5)
 2. Battle Ship  (4)
