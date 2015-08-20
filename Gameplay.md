@@ -5,8 +5,8 @@
 
 ##Image:  
 + Ships  
-+ (X)  
-+ (.)   
++ Explosion 
++ Miss   
 
 ##sound:
 + game music
