@@ -21,3 +21,5 @@
 4. When ship is destroyed
 5. Game Over (Victory & Defeat)
 6. Background music
+
+[Home](https://github.com/Gemore/SDP-Battleship/wiki)
