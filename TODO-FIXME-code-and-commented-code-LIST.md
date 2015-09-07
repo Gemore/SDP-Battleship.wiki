@@ -14,6 +14,6 @@
 
 ### In src/Model
     
+  (None)  
   
-  
-[Home](https://github.com/Gemore/SDP-Battleship/wiki)`
+[Home](https://github.com/Gemore/SDP-Battleship/wiki)
