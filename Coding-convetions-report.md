@@ -39,4 +39,5 @@ Microsoft have coding standards that discuss everything form naming files, to ta
 ## Conclusion  
   
 I recommend using the CamelCase for variable and function names as it is very easy to use and intuitive. Also it is easy to read. For general layout purposes I recommend using Microsoft's standards as it is common and easy.  
-
+  
+[Home](https://github.com/Gemore/SDP-Battleship/wiki)
