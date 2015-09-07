@@ -5,4 +5,4 @@
 [Section 5: Gameplay] (https://github.com/Gemore/SDP-Battleship/wiki/Gameplay)  
 [Section 6: Assets] (https://github.com/Gemore/SDP-Battleship/wiki/Assets)  
 [Section 7: Functional errors] (https://github.com/Gemore/SDP-Battleship/wiki/Functional-Errors)  
-[[Section 8: FIXME/TODO list]](https://github.com/Gemore/SDP-Battleship/wiki/TODO-FIXME-code-and-commented-code-LIST)
+[Section 8: FIXME/TODO list] (https://github.com/Gemore/SDP-Battleship/wiki/TODO-FIXME-code-and-commented-code-LIST)
