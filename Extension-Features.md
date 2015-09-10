@@ -23,4 +23,8 @@
     5. When time finishes, the player with higher number of token wins.
     6. IF both players will have same number of tokens then the game will end in a tie.
 
+* Ships, when destroyed, are shown on the screen.
+* Scores are displayed more clearly after each attack e.g In case of a Hit a message pops up saying +10
+* One Hit/Miss Hit in each player's turn instead of multiples
+
 [HOME](https://github.com/Gemore/SDP-Battleship/wiki)
