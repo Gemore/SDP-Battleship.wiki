@@ -1,9 +1,10 @@
 ## POSSIBLE LIST OF EXTENSION FEATURES:-
 
 * Campaign Mode
-1. There will be 5 to 10 levels in Campaign mode.
-2. Each level unlocks a new super weapon that can be used only once.
-3. At level 1 – Lightening Strike (Fire 3 shots in a vertical row).
+
+    1. There will be 5 to 10 levels in Campaign mode.
+    2. Each level unlocks a new super weapon that can be used only once.
+    3. At level 1 – Lightening Strike (Fire 3 shots in a vertical row).
 4. At level 2 – Mine (Moves  at a random position each turn until it finds an enemy ship)
 5. At level 3 -  Heal Strike (Launches 5 shots in a “+” sign pattern)
 6. At level 4 – Dynamite (Covers 9 grids on a board)
