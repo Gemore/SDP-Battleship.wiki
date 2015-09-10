@@ -25,6 +25,8 @@
 
 * Ships, when destroyed, are shown on the screen.
 * Scores are displayed more clearly after each attack e.g In case of a Hit a message pops up saying +10
-* One Hit/Miss Hit in each player's turn instead of multiples
+* One Hit in each player's turn instead of multiples.
+* Adding Timer to the current game. Player with high score wins. In case of equal scores the game ends in draw.
+
 
 [HOME](https://github.com/Gemore/SDP-Battleship/wiki)
