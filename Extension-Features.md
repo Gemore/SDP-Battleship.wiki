@@ -11,12 +11,15 @@
     7. At level 5 – Bracing (An extra ship in a random position)
     8. On the player’s turn, one of the ships can be moved to a new location. To make it exciting and challenging,    opponent‘s ship will also be moved to a new random location.
 
-*Death Match
-1.This mode will be based on a 3-4 minute timer.
-2.Players will get tokens for each Hit.
-3.Tokens will be deducted as a result of Miss Hit.
-4.Extra tokens for each ship afloat. 
-5.When time finishes, the player with higher number of token wins.
-6.IF both players will have same number of tokens then the game will end in a tie.
+
+***
+
+_**### * Death Match**_
+    1. This mode will be based on a 3-4 minute timer.
+    2. Players will get tokens for each Hit.
+    3. Tokens will be deducted as a result of Miss Hit.
+    4. Extra tokens for each ship afloat. 
+    5. When time finishes, the player with higher number of token wins.
+    6. IF both players will have same number of tokens then the game will end in a tie.
 
 [HOME](https://github.com/Gemore/SDP-Battleship/wiki)
