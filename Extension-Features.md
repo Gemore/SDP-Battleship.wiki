@@ -14,7 +14,8 @@
 
 ***
 
-_**### * Death Match**_
+### * Death Match
+
     1. This mode will be based on a 3-4 minute timer.
     2. Players will get tokens for each Hit.
     3. Tokens will be deducted as a result of Miss Hit.
